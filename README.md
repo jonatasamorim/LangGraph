@@ -202,6 +202,10 @@ These are the official agents provided and maintained by LangGraph:
 
 ---
 ### Example Applications
+## LangGraph-Based Applications
+- **[Coworker](https://github.com/leonjackman/coworker)** – Local-first AI coding agent built with LangGraph. Multi-provider (OpenAI, Ollama), MCP support, skills marketplace. MIT licensed.
+
+
 
 These applications demonstrate real-world implementations using LangGraph. From chatbots to content generation, each example showcases different patterns and best practices for building production-ready systems and can be deployed with LanGraph Cloud.
 
